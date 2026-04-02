@@ -32,7 +32,7 @@ namespace LAB5AIsha2
                 return;
             }
             string smtp = "smtp.mail.ru";
-            StringPair fromInfo = new StringPair("почта", "ФИО Студента");
+            StringPair fromInfo = new StringPair("aishamar@mail.ru", "Шихахмедова Аиша Маратовна");
             string password = "пароль";
 
             StringPair toInfo = new StringPair(textBoxEmail.Text, textBoxName.Text);
